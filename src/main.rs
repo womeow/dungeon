@@ -8,5 +8,23 @@ fn main() {
             break;
        }
     println!("<<{}>>", text.trim() );
+
+        match text.trim() {
+        "w" => {
+            println!("вперед");
+        }
+        "a" => {
+            println!("влево");
+        }
+        "s" => {
+            println!("назад");
+        }
+        "d" => {
+            println!("вправо");
+        }
+        _ => {
+            println!("неверный ввод, введите w, a, s, d");
+        }
+    }
     }
 }
